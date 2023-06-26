@@ -22,3 +22,20 @@ Datas : Contains a list of titles and messages that can be displayed on this cha
 Is a script to preload bigpicture from streaming asset. It is placed in the PersistentScene, please drag and drop the channels that use bigpicture into the notification variable array so that it can pre-load
 
 
+#### Usages
+
+You need to declare property from `ScriptableNotificationVariable`
+
+```csharp
+[SerializeField] private ScriptableNotificationVariable notiDailyChannel;
+
+// Then
+
+// Send notification immediately
+notiDailyChannel.Send();
+
+// Schedule notification after minutes from now
+notiDailyChannel.Schedule();
+```
+
+
